@@ -1,0 +1,2 @@
+-keep class com.noorcalendar.app.calendar.** { *; }
+-keep class com.noorcalendar.app.data.** { *; }
